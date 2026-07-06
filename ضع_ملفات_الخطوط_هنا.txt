@@ -1,0 +1,9 @@
+ضع هنا ملفات الخطوط من جهازك (من C:\Windows\Fonts) بالأسماء التالية:
+
+kashif-medium.ttf        ← Kashif Arabic TRIAL Medium
+kashif-regular.ttf       ← Kashif Arabic TRIAL
+ge-ss-text-light.ttf     ← GE SS Text Light
+ge-ss-text-medium.ttf    ← GE SS Text Medium / Regular
+ge-ss-two-light.ttf      ← GE SS Two Light
+
+(الامتداد .otf مقبول أيضًا — النظام يجرب الصيغتين تلقائيًا)
